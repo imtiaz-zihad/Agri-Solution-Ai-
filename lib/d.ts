@@ -1,0 +1,18 @@
+import loans from "./data/loans.json"; import gov from "./data/gov.json"; import banks from "./data/banks.json"; import src from "./data/src.json";
+import machines from "./data/machines.json"; import ngo from "./data/ngo.json"; import crops from "./data/crops.json"; import prices from "./data/prices.json";
+import wiz from "./data/wiz.json"; import cal from "./data/cal.json"; import fact from "./data/fact.json"; import inst from "./data/inst.json"; import vid from "./data/vid.json"; import plan from "./data/plan.json";
+export type B = [string, string];
+export const LOANS = loans as unknown as { id: string; rate: number; t: B; tag: B; f: [string, string, string, string][]; s: string[] }[];
+export const GOV = gov as unknown as { id: string; ti: B; st: B; amt: B; d: B[]; how: B; s: string[] }[];
+export const BANKS = banks as unknown as { id: string; t: B; ty: B; p: B[]; s: string[] }[];
+export const SRC = src as unknown as Record<string, { t: B; d: B; u: string }>;
+export const MACH = machines as unknown as { id: string; c: string; n: B; d: B; r: { h?: number; b?: number; m?: number }; sub?: number }[];
+export const PROGRAMS = ngo as unknown as { k: string; t: B; d: B }[];
+export const CROPDATA = crops as unknown as { CROPS: [B, string, B, string, string, B, B][]; CX: [B, B][][]; PF: number[][] };
+export const PRICES = prices as unknown as [string, string, string, string, B, number, number, number[]][];
+export const WIZ = wiz as unknown as { crops: [string, string, string, string][]; syms: [string, string, string, string][]; tag: Record<string, [string, string[], string[]]> };
+export const CAL = cal as unknown as [B, B, B][];
+export const FACT = fact as unknown as { call: B; callHours: string; callHoursEn: string; office: string; officeEn: string };
+export const INST = inst as unknown as [B, string, string][];
+export const VID = vid as unknown as [string, string, string][];
+export const PLAN = plan as unknown as Record<string, { now: string[]; pre: string[] }>;
